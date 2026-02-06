@@ -1,0 +1,106 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    .shop-theme {
+        font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    }
+
+    .shop-theme h1,
+    .shop-theme h2,
+    .shop-theme h3,
+    .shop-theme h4 {
+        font-family: 'Playfair Display', serif;
+    }
+
+    .shop-theme .font-display {
+        font-family: 'Playfair Display', serif;
+    }
+
+    .shop-theme .hero-gradient {
+        background: linear-gradient(to right, rgba(255, 255, 255, 0.9), transparent);
+    }
+
+    .dark .shop-theme .hero-gradient {
+        background: linear-gradient(to right, rgba(18, 18, 18, 0.9), transparent);
+    }
+
+    .admin-theme input:not([type='checkbox']):not([type='radio']):not([type='file']),
+    .admin-theme textarea,
+    .admin-theme select {
+        background-color: #f8fafc !important;
+        border-color: #cbd5e1 !important;
+        padding: 0.625rem 0.75rem;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 0.75rem;
+    }
+
+    .admin-theme input::placeholder,
+    .admin-theme textarea::placeholder {
+        color: #94a3b8;
+    }
+
+    .admin-theme input:focus,
+    .admin-theme textarea:focus,
+    .admin-theme select:focus {
+        border-color: #94a3b8 !important;
+        outline: 2px solid rgba(148, 163, 184, 0.35);
+        outline-offset: 1px;
+    }
+
+    .admin-theme input[type='file'] {
+        padding: 0.5rem;
+        border-radius: 0.75rem;
+    }
+
+    .admin-theme input[type='checkbox'],
+    .admin-theme input[type='radio'] {
+        padding: 0;
+        border-radius: 0.25rem;
+    }
+
+    .tab-active {
+        border-bottom: 2px solid #c2b01c;
+        color: #c2b01c;
+    }
+}
+
+@layer utilities {
+    .bg-primary {
+        background-color: #c2b01c;
+    }
+
+    .text-primary {
+        color: #c2b01c;
+    }
+
+    .border-primary {
+        border-color: #c2b01c;
+    }
+
+    .bg-background-light {
+        background-color: #ffffff;
+    }
+
+    .bg-background-dark {
+        background-color: #121212;
+    }
+
+    .bg-earthy-gray {
+        background-color: #f9f8f6;
+    }
+
+    .bg-dark-accent {
+        background-color: #2c2c2c;
+    }
+}
